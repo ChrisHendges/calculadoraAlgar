@@ -1,0 +1,154 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9fafb;
+  color: #333;
+  padding: 10px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Títulos verdes */
+h5 {
+  margin: 15px 0 5px;
+  padding: 6px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 6px 6px 0 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+h4 {
+  margin: 15px 0 5px;
+  padding: 6px;
+  background: #cc5522;
+  color: white;
+  border-radius: 6px 6px 0 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Botões estilo cards */
+button {
+  background: #ccc;
+  border: none;
+  color: #000;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s ease;
+  text-align: center;
+  min-height: 55px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* Botão ativo = verde */
+button.ativo {
+  background: #2e7d32 !important;
+  color: white !important;
+}
+
+/* Linha fixa (mais compacto) */
+.fixo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.fixo button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Resultado principal */
+.res {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  text-align: center;
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  min-width: 135px
+  
+}
+
+/* Cada seção vira um grid */
+.blExpansao, 
+.movelNaFatura, 
+.movelSeparado, 
+.concessaoBl, 
+.sva {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 6px;
+  margin-top: 10px;
+}
+
+/* ===== Caixa input + resultado lado a lado ===== */
+.valorPagoRes {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.valorPago, .resExtra {
+  flex: 1;
+  max-width: 200px;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.valorPago input {
+  width: 100%;
+  padding: 6px;
+  margin: 6px 0;
+  border: 2px solid #2e7d32;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.valorPago button {
+  width: 100%;
+  border: 2px solid #2e7d32;
+  background: white;
+  color: #2e7d32;
+  font-size: 13px;
+}
+
+.valorPago button:hover {
+  background: #2e7d32;
+  color: white;
+}
+
+/* Resultado da diferença */
+.resExtra {
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  line-height: 1.4;
+}

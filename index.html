@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculo Algar</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- ================= EXPANSÃO ================= -->
+    <div class="expansao">
+      <!-- BL + FIXO -->
+      <h5>VALORES EXPANSÃO BL + FIXO</h5>
+      <div class="blExpansao">
+        <button onclick="adicionar('blExp1')">
+          <span>1024 MB</span><br />
+          <span>R$: 159,90</span>
+        </button>
+
+        <button onclick="adicionar('blExp2')">
+          <span>800 MB</span><br />
+          <span>R$: 129,90</span>
+        </button>
+
+        <button onclick="adicionar('blExp3')">
+          <span>700 MB</span><br />
+          <span>R$: 129,90</span>
+        </button>
+
+        <button onclick="adicionar('blExp4')">
+          <span>600 MB</span><br />
+          <span>R$: 119,90</span>
+        </button>
+
+        <button onclick="adicionar('blExp5')">
+          <span>500 MB</span><br />
+          <span>R$: 119,90</span>
+        </button>
+
+        <button onclick="adicionar('blExp6')">
+          <span>400 MB</span><br />
+          <span>R$: 109,90</span>
+        </button>
+
+        <div class="fixo">
+          <button onclick="diminuir(10)">-</button>
+          <span>LINHA FIXA</span>
+          <button onclick="somar(15)">+</button>
+        </div>
+
+        <button onclick="resetar()">LIMPAR</button>
+      </div>
+
+      <!-- MÓVEL EXPANSÃO COM INTERNET -->
+      <h5>VALOR MÓVEL EXPANSÃO COM INTERNET</h5>
+      <div class="movelNaFatura">
+        <button onclick="adicionar('mvFatEx1')">
+          <span>130 GB</span><br />
+          <span>R$: 145,00</span>
+        </button>
+
+        <button onclick="adicionar('mvFatEx2')">
+          <span>60 GB</span><br />
+          <span>R$: 85,00</span>
+        </button>
+
+        <button onclick="adicionar('mvFatEx3')">
+          <span>30 GB</span><br />
+          <span>R$: 50,00</span>
+        </button>
+
+        <button onclick="adicionar('mvFatEx4')">
+          <span>15 GB</span><br />
+          <span>R$: 40,00</span>
+        </button>
+      </div>
+
+      <!-- MÓVEL EXPANSÃO FATURA SEPARADA -->
+      <h5>VALOR MÓVEL EXPANSÃO FATURA SEPARADA</h5>
+      <div class="movelSeparado">
+        <button onclick="adicionar('mvEx1')">
+          <span>130 GB</span><br />
+          <span>R$: 150,00</span>
+        </button>
+
+        <button onclick="adicionar('mvEx2')">
+          <span>130 GB</span><br />
+          <span>R$: 90,00</span>
+        </button>
+
+        <button onclick="adicionar('mvEx3')">
+          <span>130 GB</span><br />
+          <span>R$: 55,00</span>
+        </button>
+
+        <button onclick="adicionar('mvEx4')">
+          <span>130 GB</span><br />
+          <span>R$: 45,00</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ================= CONCESSÃO ================= -->
+    <div class="concessao">
+      <!-- BL + FIXO -->
+      <h4>VALORES CONCESSÃO BL + FIXO</h4>
+      <div class="concessaoBl">
+        <button onclick="adicionar('blCon1')">
+          <span>1024 MB</span><br />
+          <span>R$: 214,90</span>
+        </button>
+
+        <button onclick="adicionar('blCon2')">
+          <span>800 MB</span><br />
+          <span>R$: 155,00</span>
+        </button>
+
+        <button onclick="adicionar('blCon3')">
+          <span>600 MB</span><br />
+          <span>R$: 135,00</span>
+        </button>
+
+        <button onclick="adicionar('blCon4')">
+          <span>400 MB</span><br />
+          <span>R$: 129,90</span>
+        </button>
+
+        <div class="fixo">
+          <button onclick="diminuir(25)">-</button>
+          <span>LINHA FIXA</span>
+          <button onclick="somar(25)">+</button>
+        </div>
+
+        <button onclick="resetar()">LIMPAR</button>
+      </div>
+
+      <!-- MÓVEL CONCESSÃO -->
+      <h4>VALOR MÓVEL CONCESSÃO</h4>
+      <div class="movelNaFatura">
+        <button onclick="adicionar('mvCon1')">
+          <span>ILIMITADO</span><br />
+          <span>R$: 150,00</span>
+        </button>
+
+        <button onclick="adicionar('mvCon2')">
+          <span>100 GB</span><br />
+          <span>R$: 100,00</span>
+        </button>
+
+        <button onclick="adicionar('mvCon3')">
+          <span>55 GB</span><br />
+          <span>R$: 50,00</span>
+        </button>
+
+        <button onclick="adicionar('mvCon4')">
+          <span>AVULSO 55GB</span><br />
+          <span>R$: 55,00</span>
+        </button>
+
+        <button onclick="adicionar('mvCon5')">
+          <span>AVULSO 75GB</span><br />
+          <span>R$: 75,00</span>
+        </button>
+      </div>
+    </div>
+      <!-- ================= SVA ================= -->
+      <h5>SVA</h5>
+      <div class="sva">
+      <button onclick="adicionar('smartF1')">
+        <span>SUPER WIFI 4</span><br>
+        <span>R$: 130,90</span>
+      </button>
+
+      <button onclick="adicionar('smartF2')">
+        <span>SUPER WIFI 3</span><br>
+        <span>R$: 100,90</span>
+      </button>
+      
+      <button onclick="adicionar('smartF3')">
+        <span>SUPER WIFI 2</span><br>
+        <span>R$: 55,00</span>
+      </button>
+      
+      <button onclick="adicionar('smartF4')">
+        <span>SUPER WIFI</span><br>
+        <span>R$: 35,00</span>
+      </button>
+      
+      <button onclick="adicionar('fastSup')">
+        <span>FAST SUPPORT</span><br>
+        <span>R$: 48,70</span>
+      </button>
+
+      <button onclick="adicionar('protegeWeb')">
+        <span>PROTEÇÃO WEB</span><br>
+        <span>R$: 43,37</span>
+      </button>
+      
+      <button onclick="adicionar('exa1')">
+        <span>EXA PREMIUM - HERO 2</span><br>
+        <span>R$: 21,63</span>
+      </button>
+      
+      <button onclick="adicionar('exa2')">
+        <span>EXA PRO - HERO 1</span><br>
+        <span>R$: 14,00</span>
+      </button>
+      
+      <button onclick="adicionar('exa3')">
+        <span>EXA SOLUÇÃO - ESSENCIAL</span><br>
+        <span>R$: 11,81</span>
+      </button>
+      
+      <button onclick="adicionar('medico')">
+        <span>MEDIQUO</span><br>
+        <span>R$: 15,90</span>
+      </button>
+      
+      <button onclick="adicionar('ipFixo')">
+        <span>IP FIXO</span><br>
+        <span>R$: 80,09</span>
+      </button>
+      
+      <button onclick="adicionar('linkExt')">
+        <span>UP LINK EXTRA</span><br>
+        <span>R$: 10,83</span>
+      </button>
+      
+      <button onclick="adicionar('VelExtra')">
+        <span>VELOCIDADE EXTRA</span><br>
+        <span>R$: 10,00</span>
+      </button>
+      
+      <button onclick="adicionar('helpTec')">
+        <span>HELP TEC</span><br>
+        <span>R$: 9,90</span>
+      </button>
+</div>
+    <!-- ================= SVA FORA DA FATURA ================= -->
+    <h5>SVA FATURA SEPARADA</h5>
+    <div class="sva">
+    <button onclick="adicionar('smartF5')">
+      <span>SUPER WIFI 4</span><br>
+      <span>R$: 130,90</span>
+    </button>
+
+    <button onclick="adicionar('smartF6')">
+      <span>SUPER WIFI 3</span><br>
+      <span>R$: 100,90</span>
+    </button>
+    
+    <button onclick="adicionar('smartF7')">
+      <span>SUPER WIFI 2</span><br>
+      <span>R$: 69,90</span>
+    </button>
+    
+    <button onclick="adicionar('smartF8')">
+      <span>SUPER WIFI</span><br>
+      <span>R$: 39,90</span>
+    </button>
+
+    <div class="valorPago">
+      <label for="valorPagoInput">Quanto o cliente paga hoje?</label><br>
+      <input type="number" id="valorPagoInput" placeholder="Digite o valor" step="0.01">
+      <button onclick="calcularDiferenca()">Calcular Diferença</button>
+    </div>
+
+
+    <!-- ================= RESULTADO ================= -->
+  <div class="res">R$: 00,00</div> <div class="resExtra"></div>
+  </body>
+  <script src="script.js"></script>
+</html>
